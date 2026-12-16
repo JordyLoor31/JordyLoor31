@@ -21,7 +21,7 @@ Estudiante de Ingeniería en Software en la Universidad Laica Eloy Alfaro de Man
 
 <div align="center">
 
-![C#, .NET, TypeScript, NestJS, Node.js, Vue, PHP, Laravel, Tailwind CSS, PostgreSQL, Docker y Git](https://skillicons.dev/icons?i=cs,dotnet,ts,nestjs,nodejs,vue,php,laravel,tailwind,postgres,docker,git&perline=12)
+![C#, .NET, TypeScript, NestJS, Node.js, Angular, Vue, PHP, Laravel, Tailwind CSS, PostgreSQL, Docker y Git](https://skillicons.dev/icons?i=cs,dotnet,ts,nestjs,nodejs,angular,vue,php,laravel,tailwind,postgres,docker,git&perline=13)
 
 </div>
 
@@ -38,16 +38,9 @@ Plataforma web instalable (PWA) para contratar servicios técnicos en Manta. El 
 - Cierre del servicio mediante un código temporal de confirmación.
 - Reportes administrativos con filtros y exportación a PDF.
 
-```mermaid
-flowchart LR
-    A[Solicitud] --> B[Postulaciones]
-    B --> C[Selección del técnico]
-    C --> D[Registro de llegada]
-    D --> E[Confirmación con código]
-    E --> F[Calificación]
-```
+![Flujo de CamelloApp: solicitud, postulaciones, selección, llegada, confirmación y calificación](./assets/flujo-camelloapp.svg)
 
-**[Ver repositorio →](https://github.com/JordyLoor31/pwa-servicios-manta)**
+**[Ver aplicación →](https://micamelloapp.pages.dev/)** &nbsp;·&nbsp; **[Ver repositorio →](https://github.com/JordyLoor31/pwa-servicios-manta)**
 
 ---
 
@@ -61,14 +54,7 @@ Sistema de planificación académica y administrativa para una unidad universita
 - Roles y permisos para secretaría, coordinación, docentes y estudiantes.
 - Generación de reportes y documentos en PDF y Excel.
 
-```mermaid
-flowchart LR
-    A[Inicio de sesión] --> B{Rol}
-    B --> C[Secretaría] --> C1[Matrículas y revisión de sílabos]
-    B --> D[Coordinación] --> D1[Titulación y vinculación]
-    B --> E[Docente] --> E1[Sílabos, informes y laboratorio]
-    B --> F[Estudiante] --> F1[Faltas, justificaciones y documentos]
-```
+![Flujo de SISPAA: cada rol accede a sus módulos tras iniciar sesión](./assets/flujo-sispaa.svg)
 
 **[Ver repositorio →](https://github.com/JordyLoor31/sispaa)**
 
@@ -84,17 +70,7 @@ Sistema distribuido que registra infracciones y genera multas automáticamente, 
 - Almacenamiento y reintento automático cuando la mensajería no está disponible.
 - Gestión de mensajes inválidos mediante Dead Letter Queue.
 
-```mermaid
-flowchart LR
-    A[Cámara] --> B[API de Ingesta]
-    B --> C{Mensajería disponible}
-    C -- Sí --> D[Cola de infracciones]
-    C -- No --> E[Mensajes pendientes]
-    E -- Reintento --> D
-    D --> F{Mensaje válido}
-    F -- Sí --> G[Multa registrada]
-    F -- No --> H[Dead Letter Queue]
-```
+![Flujo de Control de Tránsito: ingesta, cola, reintentos, validación y multas](./assets/flujo-control-transito.svg)
 
 **[Ver repositorio →](https://github.com/JordyLoor31/ControlTransito)**
 
@@ -106,18 +82,7 @@ flowchart LR
 
 Dos servicios independientes, cada uno con su base de datos, que se coordinan mediante colas de Azure Service Bus (emulador). Construidos con FastEndpoints y .NET Aspire.
 
-```mermaid
-sequenceDiagram
-    actor Cliente
-    participant O as API Órdenes
-    participant F as API Facturación
-    Cliente->>O: Crear producto
-    O->>O: Guardar como Pendiente
-    O-->>F: Producto creado
-    F->>F: Procesar y guardar
-    F-->>O: Producto procesado
-    O->>O: Actualizar a Procesado
-```
+![Flujo de mensajes entre los servicios de Órdenes y Facturación](./assets/flujo-microservicios.svg)
 
 **[Ver repositorio →](https://github.com/JordyLoor31/MicroserviciosJordyLoor)**
 
