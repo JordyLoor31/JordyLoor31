@@ -21,9 +21,22 @@ Estudiante de Ingeniería en Software en la Universidad Laica Eloy Alfaro de Man
 
 <div align="center">
 
-![C#, .NET, TypeScript, NestJS, Node.js, Angular, Vue, PHP, Laravel, Tailwind CSS, PostgreSQL, Docker y Git](https://skillicons.dev/icons?i=cs,dotnet,ts,nestjs,nodejs,angular,vue,php,laravel,tailwind,postgres,docker,git&perline=13)
+![TypeScript, JavaScript, C#, .NET, PHP, Laravel, Node.js, NestJS, Vue, Angular y Tailwind CSS](https://skillicons.dev/icons?i=ts,js,cs,dotnet,php,laravel,nodejs,nestjs,vue,angular,tailwind&perline=11)
+
+![PostgreSQL, MongoDB, Prisma, Docker, Git, GitHub, Postman, Jest, React Native y Android Studio](https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,git,github,postman,jest,react,androidstudio&perline=11)
 
 </div>
+
+| Área | Habilidades |
+|---|---|
+| **Lenguajes** | TypeScript, JavaScript, PHP, C#, SQL |
+| **Backend** | Laravel, NestJS, ASP.NET Core, FastEndpoints, APIs REST, arquitectura limpia (SOLID) |
+| **Frontend** | Vue.js, Inertia.js, Tailwind CSS, shadcn-vue, PrimeVue, ApexCharts, PWA |
+| **Bases de datos y ORMs** | PostgreSQL, Eloquent, TypeORM, Entity Framework Core |
+| **Microservicios y mensajería** | Arquitectura basada en eventos, Azure Service Bus (emulador), .NET Aspire |
+| **Tiempo real y seguridad** | Socket.IO, notificaciones push, autenticación con JWT y Google, control de acceso por roles (Spatie) |
+| **Herramientas** | Git, GitHub, Docker, Postman, Jest, modelado de datos |
+| **Conocimientos complementarios** | Angular, MongoDB, Prisma, React Native, Android Studio, Power BI |
 
 ## Proyectos destacados
 
